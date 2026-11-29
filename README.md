@@ -6,6 +6,14 @@
 
 ## 🗂️ Projetos
 
+### [Análise Inferencial de Dengue da Baixada Fluminense](https://github.com/rafamarqsdev24/infodengue_fiocruz)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white)
+
+Pipeline de ponta a ponta de análise de dados epidemiológicos semanais do [InfoDengue](https://info.dengue.mat.br) para os 13 municípios da Baixada Fluminense. O projeto envolve a ingestão dos dados por API, preparação e análise e inferencial, com investigações sobre sazonalidade, clima e evolução temporal da dengue.
+
+---
+
 ### [Recuperação da Confiabilidade dos Dados de Vendas](https://github.com/rafamarqsdev24/cafe_sales)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
